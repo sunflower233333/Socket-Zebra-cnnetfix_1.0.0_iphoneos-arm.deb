@@ -1,0 +1,1 @@
+由哔哩哔哩up主星泫GENE开发的zebra越狱后，国行iPhone无法联网的包。适用iOS10.x
